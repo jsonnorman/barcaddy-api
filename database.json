@@ -1,0 +1,270 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "first_name": "Jason",
+      "last_name": "Norman",
+      "email": "Jason@barcaddy.com",
+      "password": "admin123",
+      "phone": "555-1000",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "first_name": "Marcus",
+      "last_name": "Reed",
+      "email": "admin2@barcaddy.com",
+      "password": "admin123",
+      "phone": "555-2000",
+      "role": "admin"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "first_name": "Seth",
+      "last_name": "Norman",
+      "email": "seth@test.com",
+      "password": "password",
+      "phone": "555-1111",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "user_id": 4,
+      "first_name": "Brittany",
+      "last_name": "Cole",
+      "email": "britt@test.com",
+      "password": "password",
+      "phone": "555-2222",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "user_id": 5,
+      "first_name": "David",
+      "last_name": "Young",
+      "email": "david@test.com",
+      "password": "password",
+      "phone": "555-3333",
+      "role": "user"
+    },
+    {
+      "id": 6,
+      "user_id": 6,
+      "first_name": "Katie",
+      "last_name": "Morgan",
+      "email": "katie@test.com",
+      "password": "password",
+      "phone": "555-4444",
+      "role": "user"
+    },
+    {
+      "id": 7,
+      "user_id": 7,
+      "first_name": "Evan",
+      "last_name": "Wright",
+      "email": "evan@test.com",
+      "password": "password",
+      "phone": "555-5555",
+      "role": "user"
+    },
+    {
+      "id": 8,
+      "user_id": 8,
+      "first_name": "Tina",
+      "last_name": "Harper",
+      "email": "tina@test.com",
+      "password": "password",
+      "phone": "555-6666",
+      "role": "user"
+    },
+    {
+      "first_name": "Judy",
+      "last_name": "Norman",
+      "email": "Judy@test.com",
+      "password": "Password",
+      "phone": "615-497-8018",
+      "role": "user",
+      "id": 9
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "item_id": 1,
+      "name": "Tennessee Toddy",
+      "description": "Whiskey cocktail",
+      "price": 11,
+      "category": "Cocktail",
+      "image_url": "https://lh3.googleusercontent.com/d/13_uYQztnrsCWWhcaeXZRoAHEqhXXtvYI",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "item_id": 2,
+      "name": "Cuban Cigar",
+      "description": "Premium cigar",
+      "price": 15,
+      "category": "Cigar",
+      "image_url": "https://lh3.googleusercontent.com/d/1rr_wfLb6My-JIuBcSTRN3SIZRf2TgWHg",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "item_id": 3,
+      "name": "Coors Light",
+      "description": "Light beer",
+      "price": 4.5,
+      "category": "Drink",
+      "image_url": "https://lh3.googleusercontent.com/d/1RJ_z5IQpF9xcOvR3OuZ2ynVauJkKXNwN",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "item_id": 4,
+      "name": "Miller Lite",
+      "description": "Light beer",
+      "price": 4.5,
+      "category": "Drink",
+      "image_url": "https://lh3.googleusercontent.com/d/1j-qvYy90eD3y5PddDowrbwxJd0Jsbmzn",
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "item_id": 5,
+      "name": "Red Gatorade",
+      "description": "Fruit punch",
+      "price": 4,
+      "category": "Drink",
+      "image_url": "https://lh3.googleusercontent.com/d/1w8GNNztaG62m7omCk0qT4Df_-1SArUue",
+      "is_active": true
+    },
+    {
+      "id": 6,
+      "item_id": 6,
+      "name": "Blue Gatorade",
+      "description": "Berry flavor",
+      "price": 4,
+      "category": "Drink",
+      "image_url": "https://lh3.googleusercontent.com/d/1drwMfVZCNKOCH4ZkpZpSwicVrHorWgEv",
+      "is_active": true
+    },
+    {
+      "id": 7,
+      "item_id": 7,
+      "name": "Snickers Bar",
+      "description": "Chocolate bar",
+      "price": 2.5,
+      "category": "Snack",
+      "image_url": "https://lh3.googleusercontent.com/d/1QvQI38WIA8T8IZFm1JpsnShGcXif0Itp",
+      "is_active": true
+    },
+    {
+      "id": 8,
+      "item_id": 8,
+      "name": "Trail Mix",
+      "description": "Nut mix",
+      "price": 3.5,
+      "category": "Snack",
+      "image_url": "https://lh3.googleusercontent.com/d/1rTIBdBYStnKYsoBJZzrnkCEtOiX1DM3R",
+      "is_active": true
+    },
+    {
+      "id": 9,
+      "item_id": 9,
+      "name": "Club Sandwich",
+      "description": "Turkey sandwich",
+      "price": 10,
+      "category": "Food",
+      "image_url": "https://lh3.googleusercontent.com/d/154ZAx8c076hxhEfUIo3hJqCql6JplfL5",
+      "is_active": true
+    },
+    {
+      "id": 10,
+      "item_id": 10,
+      "name": "Bourbon Shot",
+      "description": "Kentucky bourbon",
+      "price": 7,
+      "category": "Liquor",
+      "image_url": "https://lh3.googleusercontent.com/d/10U-TNt4yKpBSqBXpYQFbN1Uybe231DK8",
+      "is_active": true
+    },
+    {
+      "id": 11,
+      "item_id": 11,
+      "name": "Vodka Soda",
+      "description": "Refreshing cocktail",
+      "price": 9,
+      "category": "Cocktail",
+      "image_url": "https://lh3.googleusercontent.com/d/153rtsnRtDEAYyzBnVwBO5XRZvTdDNH7D",
+      "is_active": true
+    },
+    {
+      "id": 12,
+      "item_id": 12,
+      "name": "Red Bull",
+      "description": "Boost energy",
+      "price": 5,
+      "category": "Drink",
+      "image_url": "https://lh3.googleusercontent.com/d/1FNqp58NNyMwO2Bv8gtgprK_zU7mhjMzN",
+      "is_active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "user_id": 3,
+      "items": [
+        {
+          "item_id": 3,
+          "quantity": 2,
+          "price_at_purchase": 4.5,
+          "item_notes": ""
+        }
+      ],
+      "total": 9,
+      "status": "Placed",
+      "notes": "Meet me at hole 7",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "user_id": 4,
+      "items": [
+        {
+          "item_id": 2,
+          "quantity": 1,
+          "price_at_purchase": 15,
+          "item_notes": "Cut before pickup"
+        }
+      ],
+      "total": 15,
+      "status": "Placed",
+      "notes": "Pickup at hole 12",
+      "created_at": "2025-01-02T12:00:00Z",
+      "updated_at": "2025-12-16T02:00:36.608Z"
+    },
+    {
+      "user_id": 9,
+      "items": [
+        {
+          "item_id": 1,
+          "quantity": 1,
+          "price_at_purchase": 11,
+          "item_notes": "no ice"
+        }
+      ],
+      "total": 11,
+      "status": "Completed",
+      "notes": "Hole 5",
+      "created_at": "2025-12-15T10:31:21.164Z",
+      "updated_at": "2025-12-16T02:00:40.496Z",
+      "id": 3
+    }
+  ]
+}
